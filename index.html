@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
   <meta charset="utf-8">
   <title>K3s 使用手册</title>
@@ -11,7 +12,7 @@
   <!-- Prism 语法高亮主题：必须放在 docsify 主题之后 -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prism-themes@1/themes/prism-one-light.min.css">
   <link rel="stylesheet" media="(prefers-color-scheme: dark)"
-        href="https://cdn.jsdelivr.net/npm/prism-themes@1/themes/prism-one-dark.min.css">
+    href="https://cdn.jsdelivr.net/npm/prism-themes@1/themes/prism-one-dark.min.css">
 
   <style>
     :root {
@@ -27,6 +28,7 @@
     }
   </style>
 </head>
+
 <body>
   <div id="app"></div>
 
@@ -36,10 +38,10 @@
       homepage: 'README.md',
       // 适配GitHub Pages
       routerMode: 'hash',
-	  alias: {
-		'/.*/_sidebar.md': '/_sidebar.md',
-		'/.*/_navbar.md': '/_navbar.md',
-	  },
+      alias: {
+        '/.*/_sidebar.md': '/_sidebar.md',
+        '/.*/_navbar.md': '/_navbar.md',
+      },
       // 侧边栏：读取 _sidebar.md，并把文档内的二级标题也列出来
       loadSidebar: true,
       subMaxLevel: 2,
@@ -91,4 +93,5 @@
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-nginx.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-docker.min.js"></script>
 </body>
+
 </html>
